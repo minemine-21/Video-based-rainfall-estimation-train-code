@@ -1,0 +1,19 @@
+﻿# OS / editor
+.vscode/
+__pycache__/
+*.pyc
+
+# Experiment data
+Train_data/
+
+# Training logs and results
+Rain_estimate/old_logs/
+Rain_estimate/results/
+Rain_estimate/train_logs_1/
+Rain_estimate/train_logs_2/
+
+# Model artifacts
+Rain_extract/checkpoints/
+
+# Local env
+.conda/
